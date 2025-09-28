@@ -29,7 +29,7 @@ crypto_manager = CryptoManager(
 # NOTA: Esta abordagem cria UM ÚNICO bot compartilhado por todos os usuários.
 # Para múltiplos usuários com conversas separadas, seria necessário um gerenciamento de sessões.
 print("INFO:     Inicializando a instância do Bot...")
-bot_instance = Bot(persona_path='./database/Farmaceutico.json')
+bot_instance = Bot(persona_path='./database/Personalidade.json')
 if bot_instance.session:
     print("INFO:     Instância do Bot pronta para uso.")
 else:
